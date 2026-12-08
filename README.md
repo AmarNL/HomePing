@@ -1,5 +1,7 @@
 # HomePing
 
+> **Guide & Preview:** [amarnl.github.io/guides/homeping.html](https://amarnl.github.io/guides/homeping.html) · **Hub:** [amarnl.github.io](https://amarnl.github.io/)
+
 > **Status:** v0.1.0 (Working)
 
 Lightweight homelab/NAS reachability checker, Wake-on-LAN magic packet sender, and mobile-friendly local web dashboard built with Python 3.12 stdlib.
